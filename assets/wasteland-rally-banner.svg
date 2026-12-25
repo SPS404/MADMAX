@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">MADMAX: Wasteland Rally</title>
+  <desc id="desc">A custom desert racing banner with a car speeding through a moonlit canyon at sunset.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#10121b"/>
+      <stop offset=".58" stop-color="#34202a"/>
+      <stop offset="1" stop-color="#b64d2f"/>
+    </linearGradient>
+    <radialGradient id="sunset">
+      <stop offset="0" stop-color="#ffb05b" stop-opacity=".85"/>
+      <stop offset=".38" stop-color="#f16a3d" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f16a3d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#9b5638"/>
+      <stop offset="1" stop-color="#211c20"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#d6b38a"/>
+      <stop offset=".45" stop-color="#8f664f"/>
+      <stop offset="1" stop-color="#332c30"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#sky)"/>
+  <ellipse cx="955" cy="170" rx="270" ry="180" fill="url(#sunset)"/>
+  <circle cx="955" cy="166" r="52" fill="#ffc16f" opacity=".8"/>
+  <circle cx="955" cy="166" r="73" fill="#ff8247" opacity=".22" filter="url(#soft-glow)"/>
+
+  <g fill="#f3d9b3" opacity=".72">
+    <circle cx="778" cy="68" r="1.8"/><circle cx="835" cy="111" r="1.2"/>
+    <circle cx="1005" cy="71" r="1.5"/><circle cx="1080" cy="119" r="1.2"/>
+    <circle cx="908" cy="54" r="1.1"/><circle cx="1140" cy="58" r="1.7"/>
+    <circle cx="720" cy="133" r="1.2"/><circle cx="1044" cy="202" r="1.1"/>
+  </g>
+
+  <path d="M0 265 92 208 145 225 233 150 280 183 363 128 418 184 512 151 582 207 670 170 759 224 844 182 920 220 1007 165 1073 200 1147 148 1200 178V420H0Z" fill="#442b2d"/>
+  <path d="M0 292 112 245 206 268 317 204 391 234 500 189 584 242 681 216 766 260 857 210 943 248 1030 198 1110 236 1200 194V420H0Z" fill="#241f27"/>
+  <path d="M0 231 78 153 126 197 213 98 264 147 332 73 389 145 462 121 530 188 602 160 664 225 664 420H0Z" fill="#30212a"/>
+  <path d="M1200 218 1121 143 1072 187 991 104 943 154 879 82 824 149 752 127 694 191 640 174 610 230V420H1200Z" fill="#30212a"/>
+
+  <path d="M0 303 264 270 452 293 605 258 756 293 934 263 1200 306V420H0Z" fill="#6d392d"/>
+  <path d="M514 264 666 264 1050 420H146Z" fill="url(#road)"/>
+  <path d="M589 264h7L539 420h-12Z" fill="#e9b778" opacity=".8"/>
+  <path d="M651 264h7l139 156h-15Z" fill="#e9b778" opacity=".8"/>
+  <path d="m623 278 4 0 4 22h-10Zm-13 59h12l-9 37h-17Zm24 0h12l17 37h-16Zm-57 83h21l-6 0Z" fill="#f0c98e" opacity=".64"/>
+  <path d="M0 322 240 302 407 331 264 420H0Zm1200 0-237-18-176 30 157 86h256Z" fill="#17191e" opacity=".75"/>
+
+  <g fill="#f8a35e" opacity=".52">
+    <circle cx="470" cy="313" r="3"/><circle cx="438" cy="328" r="2"/>
+    <circle cx="414" cy="342" r="2.5"/><circle cx="390" cy="357" r="1.7"/>
+    <circle cx="760" cy="315" r="2"/><circle cx="793" cy="333" r="3"/>
+    <circle cx="827" cy="349" r="2"/><circle cx="862" cy="366" r="2.5"/>
+  </g>
+
+  <g transform="translate(662 270)">
+    <ellipse cx="112" cy="91" rx="160" ry="15" fill="#0c0d12" opacity=".72"/>
+    <path d="M-39 62 3 28 75 20 122 38 169 44 194 64 190 82H-44Z" fill="url(#metal)" stroke="#1b1a1e" stroke-width="5"/>
+    <path d="m14 31 22-20 38-3 3 30H5Zm69-21 34 4 34 24H85Z" fill="#202630" stroke="#18181c" stroke-width="4"/>
+    <path d="m-39 62 32-4 14 24h-47Zm198-2 35 5-7 18h-37Z" fill="#d9a05f"/>
+    <path d="M-11 45h39m-42 9h52M91 46h47m-38 9h61" stroke="#252228" stroke-width="4"/>
+    <path d="M153 43 178 31l9 4-17 16m-204-17-20 12 4 9 23-8" fill="none" stroke="#ba5838" stroke-width="5"/>
+    <path d="M-25 34h27m-20-9h19" stroke="#d7c09a" stroke-width="4"/>
+    <circle cx="2" cy="76" r="24" fill="#111318" stroke="#090a0d" stroke-width="5"/>
+    <circle cx="2" cy="76" r="10" fill="#917253" stroke="#d1aa79" stroke-width="4"/>
+    <circle cx="148" cy="76" r="24" fill="#111318" stroke="#090a0d" stroke-width="5"/>
+    <circle cx="148" cy="76" r="10" fill="#917253" stroke="#d1aa79" stroke-width="4"/>
+    <path d="M194 61h14v8h-14Z" fill="#ff6d36"/>
+    <path d="M-43 69h-21m14-8h-22" stroke="#f08c49" stroke-width="5"/>
+    <path d="M179 54h32" stroke="#bd9b72" stroke-width="5"/>
+  </g>
+
+  <path d="M48 50h96" stroke="#ff7544" stroke-width="4"/>
+  <text x="54" y="88" fill="#f2bc83" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="5">WASTELAND MOTORSPORT / LAST LIGHT</text>
+  <text x="48" y="168" fill="#fff2dc" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="76" font-weight="900" letter-spacing="2">MADMAX</text>
+  <text x="54" y="210" fill="#ff8a4c" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" letter-spacing="7">WASTELAND RALLY</text>
+  <text x="56" y="247" fill="#e5c7a6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">NO ROAD. NO RULES. NO TURNING BACK.</text>
+</svg>

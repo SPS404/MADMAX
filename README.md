@@ -1,90 +1,120 @@
-# MADMAX: Wasteland Rally
+<div align="center">
 
-> **WASTELAND MOTORSPORT / LAST LIGHT**  
-> No road. No rules. No turning back.
+<img src="assets/wasteland-rally-banner.svg" alt="MADMAX: Wasteland Rally — a desert racer charging through a canyon at last light" width="100%" />
 
-A keyboard-driven, single-player 3D desert racer. Choose a route, outdrive five rival cars, chain a drift into nitro, and survive the hazards between you and the finish.
+# 🏁 MADMAX: Wasteland Rally
 
-| **Four routes** | **Three-lap races** | **Day and night** | **Keyboard controls** |
-|:---:|:---:|:---:|:---:|
-| Canyon, valley, highway, badlands | Race against five rivals | Switch modes on the fly | WASD or arrow keys |
+### THE ROAD ENDS. THE RACE DOESN'T.
 
-## The run
+An arcade-style, single-player 3D racer built for speed, dust, and one more lap.
+Pick your wasteland. Outrun five rivals. Make the finish.
 
-- **Race four distinct tracks** with different terrain, road surfaces, jumps, and hazards.
-- **Tune your line on the fly:** steer through corners, drift to build nitro, and burn it to surge ahead.
-- **Take the ramps** and manage the landing as the track drops away beneath you.
-- **Push through the wreckage:** roadside crates break apart on impact, while collisions and roadside raiders make the route less predictable.
-- **Choose your light.** Run under the desert sun or toggle the moonlit night mode from the menu or with `N`.
-- Keep an eye on the **lap timer, position, speed, gear, and nitro HUD** as the race unfolds.
+[![GitHub stars](https://img.shields.io/github/stars/SPS404/MADMAX?style=for-the-badge&logo=github&color=ff6b35)](https://github.com/SPS404/MADMAX/stargazers)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=111827)
+![Three.js](https://img.shields.io/badge/Three.js-3D-ffffff?style=for-the-badge&logo=threedotjs&logoColor=111827)
+![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6?style=for-the-badge&logo=typescript&logoColor=ffffff)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=ffffff)
 
-## Choose your route
+**Four tracks** &nbsp;•&nbsp; **Three laps** &nbsp;•&nbsp; **Five rivals** &nbsp;•&nbsp; **Day or night**
 
-| Track | What’s waiting out there |
+</div>
+
+---
+
+## 🔥 The race
+
+This is a keyboard-first desert brawl where the road is only a suggestion. Hold your line through the corners, throw the car into a drift to charge nitro, then use the boost to claw back a place.
+
+| 🏜️ Pick your battlefield | 🏎️ Fight for position | ⚡ Make your move |
+|---|---|---|
+| Four distinct routes with different surfaces, jumps, and hazards. | Race a six-car grid across three laps. | Drift for nitro, hit the ramps, and break through roadside crates. |
+
+### What’s out there
+
+- **A custom 3D race world** with canyon walls, desert terrain, road details, and changing elevation.
+- **Four routes** ranging from sandstone jumps to fast highway stretches and reflective floodwater.
+- **Arcade handling** with speed-sensitive steering, drift control, collisions, and nitro.
+- **Track chaos:** ramps, breakable crates, roadside raiders, thrown cans, and fire hazards.
+- **Day and moonlit night modes**—switch from the menu or tap `N` during a race.
+- **Race-ready HUD** for your lap, position, speed, gear, and nitro reserve.
+- **Three camera angles**, sound effects, and quick pause/restart controls.
+
+## 🗺️ Choose your route
+
+| Route | Race briefing |
 |---|---|
 | **Desert Canyon** | Sandstone ramps and canyon jumps |
 | **Sunken Valley** | Reflective floodwater and cliff gaps |
 | **Wasteland Highway** | Fast asphalt, rough edges, and jumps |
 | **Rocky Badlands** | Badlands launches and rocky drops |
 
-## Controls
+## 🎮 Controls
 
-| Input | Action |
-|---|---|
-| `W` / `↑` | Accelerate |
-| `S` / `↓` | Brake / reverse |
-| `A` / `←` | Turn left |
-| `D` / `→` | Turn right |
-| `Space` | Drift / handbrake |
-| `Shift` | Nitro |
-| `R` | Reset your car on the track |
-| `C` | Change camera |
-| `P` or `Esc` | Pause or resume |
-| `N` | Toggle night mode |
+| Key | Action | Key | Action |
+|---|---|---|---|
+| `W` / `↑` | Accelerate | `S` / `↓` | Brake / reverse |
+| `A` / `←` | Turn left | `D` / `→` | Turn right |
+| `Space` | Drift / handbrake | `Shift` | Nitro |
+| `R` | Reset car on track | `C` | Change camera |
+| `P` or `Esc` | Pause / resume | `N` | Toggle night mode |
 
-The menu also has a **Night Mode** switch and an audio mute button.
+Use the menu’s **Night Mode** switch and mute button any time before the start.
 
-## Fire it up
+## 🚦 Start your engine
 
 ### Requirements
 
-- Node.js **20.19+** or **22.12+**
-- npm
+- **Node.js 20.19+** or **22.12+**
+- **npm**
 - A modern desktop browser with WebGL enabled
 
-### Run locally
+### Run the game locally
 
 ```bash
-npm install
+git clone https://github.com/SPS404/MADMAX.git
+cd MADMAX
+npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite, select a track, and race.
+Open the local address Vite prints in the terminal, choose a track, and race.
 
-### Build and preview
+### Build a production version
 
 ```bash
 npm run build
 npm run preview
 ```
 
-The build runs the TypeScript check and creates the production site in `dist/`. Serve that directory through an HTTP server; opening `dist/index.html` directly with `file://` is not supported.
+The build runs the TypeScript check and writes the site to `dist/`. Use an HTTP server to preview or host it; opening the built page directly with `file://` is not supported.
 
-## Under the hood
+## 🧰 Built with
 
-- **React**, **TypeScript**, and **Vite** power the menu, HUD, and development workflow.
-- **Three.js** renders the race world and handles the custom vehicle simulation, AI rivals, track hazards, and visual effects.
-- **Zustand** shares race and menu state with the interface.
+| Tool | What it does |
+|---|---|
+| **React** + **TypeScript** | Menu, HUD, loading screen, and application structure |
+| **Three.js** | 3D world, rendering, vehicle simulation, AI, and effects |
+| **Zustand** | Shared race and interface state |
+| **Vite** | Local development server and production build |
 
-### Project map
+## 📁 Project map
 
 ```text
 src/
-├── App.tsx          # Loading screen, track menu, HUD, and pause/results panels
+├── App.tsx          # Loading screen, track menu, HUD, pause, and results
 └── game/
-    ├── config.ts    # Track definitions
-    ├── engine.ts    # Three.js scene, vehicle physics, AI, audio, and race loop
-    └── store.ts     # Shared interface and race state
+    ├── config.ts    # Track definitions and tuning
+    ├── engine.ts    # Three.js scene, physics, AI, audio, and race loop
+    └── store.ts     # Shared game and interface state
+assets/
+└── wasteland-rally-banner.svg
 ```
 
-Built for desktop keyboard play. Grab a line, hold the drift, and make the finish.
+---
+
+<div align="center">
+
+**Built for desktop keyboard play.**<br />
+Grab a line. Hold the drift. Own the wasteland. 🏁
+
+</div>
