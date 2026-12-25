@@ -487,7 +487,7 @@ if(c.cp>=LAPS*CPS){c.done=++finishOrder;c.score=1e7-c.done;if(c==me)finish();ret
 const n=S[((c.cp+1)%CPS)*N/CPS];c.score=c.cp*1e4-hypot(c.pos.x-n.x,c.pos.z-n.z)}
 const park=(c,dt)=>drive(c,dt,c.vel.length()>2?-.6:0,0,false,false);
 function step(dt){if(state=='race')clock+=dt;
-for(let i=0;i<6;i++){const c=cars[i];if(c.done)park(c,dt);else if(i)ai(c,dt);else{const throttle=key('KeyW','ArrowUp')-key('KeyS','ArrowDown'),steerRight=key('KeyD','ArrowRight'),steerLeft=key('KeyA','ArrowLeft');drive(c,dt,throttle,steerRight-steerLeft,!!keys.Space,!!(keys.ShiftLeft||keys.ShiftRight))}}
+for(let i=0;i<6;i++){const c=cars[i];if(c.done)park(c,dt);else if(i)ai(c,dt);else{const throttle=key('KeyW','ArrowUp')-key('KeyS','ArrowDown'),steerRight=key('KeyD','ArrowRight'),steerLeft=key('KeyA','ArrowLeft');drive(c,dt,throttle,steerLeft-steerRight,!!keys.Space,!!(keys.ShiftLeft||keys.ShiftRight))}}
 collide();for(let i=0;i<6;i++)progress(cars[i]);for(let j=0;j<props.length;j++){const p=props[j];if(p.t>0&&(p.t-=dt)<=0)p.m.visible=true}}
 
 /* UI BRIDGE */
